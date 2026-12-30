@@ -10,8 +10,8 @@ import org.springframework.web.bind.annotation.RestController;
 public class ProdutoController {
 
     @PostMapping
-    public ProdutoController salvar(@RequestBody ProdutoController produto) {
-        System.out.println(produto);
+    public ProdutoFormRequest salvar(@RequestBody ProdutoFormRequest produto) {
+        System.out.println(produto.toString());
         return produto;
     }
 }
